@@ -1,2 +1,1 @@
 # Sorrento website concept
-Open index.html in your browser. Upload index.html, style.css and script.js to the root of a GitHub repository. In Settings > Pages, choose Deploy from a branch, main, / (root). External Unsplash photos and Google Fonts require internet access; replace illustrative images with approved restaurant photos before publication. Menu categories are illustrative. No live reservation service is connected; the visit button opens a map search. Confirm all restaurant details before publishing.

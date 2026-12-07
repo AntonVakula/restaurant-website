@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Sorrento | Bunclody
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+  <script defer="" src="script.js">
+  </script>
+ </head>
+ <body>
+  <header>
+   <a class="brand" href="#home">
+    SORRENTO
+    <span>
+     BUNCLODY · IRELAND
+    </span>
+   </a>
+   <button aria-expanded="false" aria-label="Toggle navigation" id="toggle">
+    ☰
+   </button>
+   <nav>
+    <a href="#home">
+     Home
+    </a>
+    <a href="#about">
+     Our story
+    </a>
+    <a href="menu.html">
+     Menu
+    </a>
+    <a href="#visit">
+     Visit us
+    </a>
+    <a class="nav-book" href="#booking">
+     Book a table
+    </a>
+   </nav>
+  </header>
+  <main>
+   <section class="hero" id="home">
+    <div class="hero-content">
+     <p class="eyebrow">
+      A taste of Italy
+     </p>
+     <h1>
+      Good food.
+      <br/>
+      <em>
+       Beautiful moments.
+      </em>
+     </h1>
+     <p>
+      Discover the warmth of Italian dining in the heart of Bunclody.
+     </p>
+     <a class="btn" href="#menu">
+      Explore the menu
+     </a>
+     <a class="btn outline" href="#booking">
+      Book a table
+     </a>
+    </div>
+    <a class="scroll" href="#about">
+     SCROLL TO DISCOVER ↓
+    </a>
+   </section>
+   <section class="split" id="about">
+    <div aria-label="Illustrative Italian dining photograph" class="photo" role="img">
+    </div>
+    <div>
+     <p class="eyebrow">
+      Welcome to Sorrento
+     </p>
+     <h2>
+      Inspired by Italy.
+      <br/>
+      Made for sharing.
+     </h2>
+     <p>
+      Nestled in the charming town of Bunclody, County Wexford, Sorrento brings together the warmth of Italian hospitality, the passion for delicious food and the joy of sharing unforgettable moments.
+    Inspired by the beautiful coastal town of Sorrento in southern Italy, our restaurant celebrates the rich traditions and timeless flavours of Italian cuisine. We believe that food is more than just a 
+    meal — it is an experience that brings families, friends and communities together.At Sorrento, our philosophy is simple: beautiful food, genuine hospitality and a welcoming atmosphere where everyone 
+    feels at home. From comforting Italian classics to delightful desserts, every dining experience is an opportunity to discover the true spirit of Italy.Whether you are celebrating a special occasion,
+     enjoying a romantic evening or simply gathering with family and friends, Sorrento is a place to relax, connect and create lasting memories.Our ambition is to bring a little piece of Italy to the 
+    heart of Bunclody, where every visit becomes a moment worth remembering.
+     </p>
+     <a class="textlink" href="#menu">
+      Discover our food →
+     </a>
+    </div>
+   </section>
+   <section class="menu" id="menu">
+    <p class="eyebrow">
+     Discover the flavours
+    </p>
+    <h2>
+     At the table
+    </h2>
+    <p class="muted">
+     Explore our menu, including pizza sizes and prices.
+    </p>
+    <div class="menu-links">
+     <a class="btn" href="menu.html">
+      View full menu
+     </a>
+    </div>
+    <div class="cards">
+     <a class="menu-card-link" href="menu.html#pizza">
+      <article data-kind="pizza">
+       <div class="food pizza">
+       </div>
+       <h3>
+        Italian pizza
+       </h3>
+       <p>
+        Classic Italian inspiration.
+       </p>
+       <p class="textlink">
+        View menu →
+       </p>
+      </article>
+     </a>
+     <a class="menu-card-link" href="menu.html#pasta">
+      <article data-kind="pasta">
+       <div class="food pasta">
+       </div>
+       <h3>
+        Pasta
+       </h3>
+       <p>
+        Comforting Mediterranean flavours.
+       </p>
+       <p class="textlink">
+        View menu →
+       </p>
+      </article>
+     </a>
+     <a class="menu-card-link" href="menu.html#dessert">
+      <article data-kind="dessert">
+       <div class="food dessert">
+       </div>
+       <h3>
+        Sweet endings
+       </h3>
+       <p>
+        Something to finish the evening.
+       </p>
+       <p class="textlink">
+        View menu →
+       </p>
+      </article>
+     </a>
+    </div>
+   </section>
+   <section class="booking" id="booking">
+    <div class="booking-intro">
+     <p class="eyebrow">
+      Reservations · Sorrento
+     </p>
+     <h2>
+      Make it a
+      <br/>
+      <em>
+       beautiful evening.
+      </em>
+     </h2>
+     <p>
+      Choose your preferred date, time and company. Let us know what would make your visit special.
+     </p>
+     <p class="opening-hours">
+      Opening hours: 15:00–22:00
+     </p>
+     <div class="booking-note">
+      01 — Your table
+      <br/>
+      02 — Your details
+      <br/>
+      03 — Review your request
+     </div>
+     <p class="muted">
+      Preview mode: no requests are sent to the restaurant until a reservation service is configured.
+     </p>
+    </div>
+    <form class="booking-form" id="reservation">
+     <p class="eyebrow">
+      Your reservation
+     </p>
+     <h3>
+      Find your table
+     </h3>
+     <div class="fields">
+      <label>
+       Date
+       <input name="date" required="" type="date"/>
+      </label>
+      <label>
+       Preferred time
+       <select name="time" required="">
+        <option value="">
+         Choose a time
+        </option>
+       </select>
+      </label>
+      <label>
+       Guests
+       <select name="guests" required="">
+        <option value="">
+         Party size
+        </option>
+        <option>
+         1
+        </option>
+        <option>
+         2
+        </option>
+        <option>
+         3
+        </option>
+        <option>
+         4
+        </option>
+        <option>
+         5
+        </option>
+        <option>
+         6
+        </option>
+        <option>
+         7
+        </option>
+        <option>
+         8
+        </option>
+       </select>
+      </label>
+      <label>
+       Seating preference
+       <select name="seating">
+        <option>
+         No preference
+        </option>
+        <option>
+         Quiet table
+        </option>
+        <option>
+         Window table
+        </option>
+       </select>
+      </label>
+      <label>
+       Full name
+       <input autocomplete="name" maxlength="100" name="name" placeholder="Your name" required=""/>
+      </label>
+      <label>
+       Phone
+       <input autocomplete="tel" maxlength="30" name="phone" placeholder="Your phone number" required="" type="tel"/>
+      </label>
+      <label class="wide">
+       Email
+       <input autocomplete="email" maxlength="150" name="email" placeholder="you@example.com" required="" type="email"/>
+      </label>
+      <label class="wide">
+       Special requests (optional)
+       <textarea maxlength="500" name="notes" placeholder="Celebration or seating requests" rows="3"></textarea>
+      </label>
+     </div>
+     <p class="muted small">
+      Times and seating options are illustrative preferences, not verified availability.
+     </p>
+     <button class="btn booking-submit" type="submit">
+      Review reservation →
+     </button>
+     <p id="booking-status" role="status">
+     </p>
+    </form>
+    <dialog id="review">
+     <div class="review-inner">
+      <p class="eyebrow">
+       Review your request
+      </p>
+      <h3>
+       Your evening at Sorrento
+      </h3>
+      <dl id="summary">
+      </dl>
+      <p class="muted" id="review-note">
+      </p>
+      <div class="review-actions">
+       <button class="btn outline" id="edit-booking" type="button">
+        Edit details
+       </button>
+       <button class="btn" id="send-booking" type="button">
+        Finish preview
+       </button>
+      </div>
+     </div>
+    </dialog>
+   </section>
+   <section class="visit" id="visit">
+    <p class="eyebrow">
+     Make an evening of it
+    </p>
+    <h2>
+     Your table awaits.
+    </h2>
+    <p>
+     Sorrento · Bunclody, County Wexford, Ireland
+    </p>
+    <p>
+     Opening hours: 15:00–22:00. Contact the restaurant to confirm table availability.
+    </p>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Sorrento+Restaurant+Bunclody+Ireland" rel="noopener" target="_blank">
+     Find the restaurant
+    </a>
+   </section>
+  </main>
+  <footer>
+   SORRENTO
+   <span>
+    · Website concept · Photography is illustrative
+   </span>
+  </footer>
+ </body>
+</html>
